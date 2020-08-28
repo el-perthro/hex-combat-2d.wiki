@@ -5,10 +5,10 @@ Hex-combat is going to be a 2d mobile game. You are going to play 1v1 combats an
 This is the plan:
 
 ## 0.1 basic setup
-* [ ] create 2d project
-* [ ] create basic hex tilemap
+* [x] create 2d project
+* [x] create basic hex tilemap
 * [ ] run project on android
-* [ ] make tilemaps selectable by highlight them after touch
+* [x] make tilemaps selectable by highlight them after click (and touch)
 ## 0.2 environmental pre-conditions
 * [ ] define starting hex and make it the only selectable one
 * [ ] after 'build' something, the neighbouring hextiles are also selectable
