@@ -7,10 +7,10 @@ This is the plan:
 ## 0.1 basic setup
 * [x] create 2d project
 * [x] create basic hex tilemap
-* [ ] run project on android
+* [x] run project on android
 * [x] make tilemaps selectable by highlight them after click (and touch)
 ## 0.2 environmental pre-conditions
-* [ ] define starting hex and make it the only selectable one
+* [x] define starting hex and make it the only selectable one
 * [ ] after 'build' something, the neighbouring hextiles are also selectable
 * [ ] add some kind of currency to the game
 * [ ] add a basic periodic income generator
