@@ -38,3 +38,28 @@ This is the plan:
 * [ ] persist the score on phone
 ## 0.6 Player vs. player
 * [ ] add possibility for networking and somehow get a second player into the game
+## 0.7 More towers
+## 0.8 Animations and Models/Assets
+## 0.9 Polish it! 
+* [ ] Fix the bugs
+* [ ] Test the game loop and optimize little things
+* [ ] make some balance changes
+## 1.0
+* [ ] Release game in the PlayStore
+* [ ] Get freakin' feedback from the world and make the game great
+
+
+
+Roadmap to 2.0
+* Networking: Player vs. Player
+* More Towers (Offensive, defensive, utility)
+* Some kind of monetization (sell game, ads, ingame shop)
+* More maps
+* Tower evolution with game currency
+* Scoreboard
+
+Roadmap to 3.0
+* More Towers
+* Reengineer the graphics
+* Guild + Chat
+* Make the game popular
