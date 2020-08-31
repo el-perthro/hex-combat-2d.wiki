@@ -11,14 +11,30 @@ This is the plan:
 * [x] make tilemaps selectable by highlight them after click (and touch)
 ## 0.2 environmental pre-conditions
 * [x] define starting hex and make it the only selectable one
+* [ ] add a build button
 * [ ] after 'build' something, the neighbouring hextiles are also selectable
 * [ ] add some kind of currency to the game
 * [ ] add a basic periodic income generator
+* [ ] add first ui elements
 ## 0.3 action thorugh towers
 * [ ] add first tower to the game
 * [ ] add attributes like healthpoints, attackpower and range to the tower
+* [ ] add functionality of player vs. player
+* [ ] add an enemy starting point
 * [ ] make tower detect enemy neighoured towers
 * [ ] let tower attack enemy tower
 * [ ] remove towers from game after death
-## 0.4
+## 0.4 add ai to make it playable
+* [ ] make an income generator for enemy
+* [ ] make the enemy build towers
+* [ ] add lose/win conditions
+* [ ] add coloring of enemy tiles
+* [ ] add healthbars for towers
+## 0.5 Finish a game loop!
+* [ ] add a startmenu in the entering scene
+* [ ] make the game loop !
+* [ ] add some kind of score to the game
+* [ ] persist the score from scene to scene
+* [ ] persist the score on phone
+## 0.6 Player vs. player
 * [ ] add possibility for networking and somehow get a second player into the game
