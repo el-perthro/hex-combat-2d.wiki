@@ -1,2 +1,1 @@
-Hours invested:
-11
+Hours invested: 7
