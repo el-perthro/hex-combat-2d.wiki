@@ -11,8 +11,8 @@ This is the plan:
 * [x] make tilemaps selectable by highlight them after click (and touch)
 ## 0.2 environmental pre-conditions
 * [x] define starting hex and make it the only selectable one
-* [ ] add a build button
-* [ ] after 'build' something, the neighbouring hextiles are also selectable
+* [x] add a build button
+* [x] after 'build' something, the neighbouring hextiles are also selectable
 * [ ] add some kind of currency to the game
 * [ ] add a basic periodic income generator
 * [ ] add first ui elements
