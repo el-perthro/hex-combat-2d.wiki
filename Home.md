@@ -13,17 +13,18 @@ This is the plan:
 * [x] define starting hex and make it the only selectable one
 * [x] add a build button
 * [x] after 'build' something, the neighbouring hextiles are also selectable
-* [ ] add some kind of currency to the game
-* [ ] add a basic periodic income generator
-* [ ] add first ui elements
+* [x] add some kind of currency to the game
+* [x] add a basic periodic income generator
+* [x] add first ui elements
 ## 0.3 action thorugh towers
-* [ ] add first tower to the game
+* [x] add first tower to the game
 * [ ] add attributes like healthpoints, attackpower and range to the tower
 * [ ] add functionality of player vs. player
 * [ ] add an enemy starting point
 * [ ] make tower detect enemy neighoured towers
 * [ ] let tower attack enemy tower
 * [ ] remove towers from game after death
+* [ ] add upgradable tower levels
 ## 0.4 add ai to make it playable
 * [ ] make an income generator for enemy
 * [ ] make the enemy build towers
