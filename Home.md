@@ -19,7 +19,6 @@ This is the plan:
 ## 0.3 action thorugh towers
 * [x] add first tower to the game
 * [ ] add attributes like healthpoints, attackpower and range to the tower
-* [ ] add functionality of player vs. player
 * [ ] add an enemy starting point
 * [ ] make tower detect enemy neighoured towers
 * [ ] let tower attack enemy tower
@@ -39,6 +38,7 @@ This is the plan:
 * [ ] persist the score on phone
 ## 0.6 Player vs. player
 * [ ] add possibility for networking and somehow get a second player into the game
+* [ ] add functionality of player vs. player
 ## 0.7 More towers
 ## 0.8 Animations and Models/Assets
 ## 0.9 Polish it! 
