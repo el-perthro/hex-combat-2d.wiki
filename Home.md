@@ -18,8 +18,8 @@ This is the plan:
 * [x] add first ui elements
 ## 0.3 action thorugh towers
 * [x] add first tower to the game
-* [ ] add attributes like healthpoints, attackpower and range to the tower
-* [ ] add an enemy starting point
+* [x] add attributes like healthpoints, attackpower and range to the tower
+* [x] add an enemy starting point
 * [ ] make tower detect enemy neighoured towers
 * [ ] let tower attack enemy tower
 * [ ] remove towers from game after death
