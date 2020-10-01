@@ -20,16 +20,16 @@ This is the plan:
 * [x] add first tower to the game
 * [x] add attributes like healthpoints, attackpower and range to the tower
 * [x] add an enemy starting point
-* [ ] make tower detect enemy neighoured towers
-* [ ] let tower attack enemy tower
-* [ ] remove towers from game after death
-* [ ] add upgradable tower levels
+* [x] make tower detect enemy neighoured towers
+* [x] let tower attack enemy tower
+* [x] remove towers from game after death
+* [x] add upgradable tower levels
 ## 0.4 add ai to make it playable
 * [ ] make an income generator for enemy
 * [ ] make the enemy build towers
 * [ ] add lose/win conditions
-* [ ] add coloring of enemy tiles
-* [ ] add healthbars for towers
+* [x] add coloring of enemy tiles
+* [x] add healthbars for towers
 ## 0.5 Finish a game loop!
 * [ ] add a startmenu in the entering scene
 * [ ] make the game loop !
