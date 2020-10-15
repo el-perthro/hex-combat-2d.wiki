@@ -25,8 +25,8 @@ This is the plan:
 * [x] remove towers from game after death
 * [x] add upgradable tower levels
 ## 0.4 add ai to make it playable
-* [ ] make an income generator for enemy
-* [ ] make the enemy build towers
+* [x] make an income generator for enemy
+* [x] make the enemy build towers
 * [ ] add lose/win conditions
 * [x] add coloring of enemy tiles
 * [x] add healthbars for towers
